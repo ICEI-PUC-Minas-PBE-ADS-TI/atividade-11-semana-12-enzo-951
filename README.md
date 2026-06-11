@@ -4,12 +4,13 @@ Nesta atividade, vamos trabalhar com uma API de mercado para montar uma interfac
 
 ## Informações Gerais
 
-- Nome:
-- Matrícula:
+- Nome: Enzo Gabriel Mendes Maciel
+- Matrícula: 909133
 
 ## Prints do trabalho
 
 <<  COLOQUE A IMAGEM - LISTA DE CARDS COM FILMES - AQUI >>
+![alt text](<Captura de tela de 2026-06-10 20-25-35.png>)
 
 <<  COLOQUE A IMAGEM - RESULTADO DE UMA PESQUISA - AQUI >>
-
+![alt text](<Captura de tela de 2026-06-10 20-23-36.png>)

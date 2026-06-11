@@ -1,13 +1,37 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Todos os Itens</title>
-    <script src="script.js"></script>
+    <title>Catálogo de Filmes</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <div class="container">
+        <h1>Catálogo de Filmes</h1>
+        
+        <div class="search-section">
+            <input 
+                id="search" 
+                type="text" 
+                placeholder="Buscar filme..." 
+                class="search-input"
+            >
+            <button id="btnSearch" class="btn-search">Buscar</button>
+            
+            <select id="filter" class="filter-select">
+                <option value="all">Todos</option>
+                <option value="rating">Melhor Avaliados</option>
+                <option value="recent">Mais Recentes</option>
+                <option value="year">Últimos 5 Anos</option>
+            </select>
+        </div>
+        
+        <p id="message" class="message"></p>
+        
+        <div id="movie-list" class="movie-list"></div>
+    </div>
     
+    <script src="script.js"></script>
 </body>
 </html>
